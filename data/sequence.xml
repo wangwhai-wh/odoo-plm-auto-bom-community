@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <record id="seq_plm_production_plan" model="ir.sequence">
+            <field name="name">Production Plan</field>
+            <field name="code">plm.production.plan</field>
+            <field name="prefix">PPL/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_auto_purchase_request" model="ir.sequence">
+            <field name="name">Auto Purchase Request</field>
+            <field name="code">auto.purchase.request</field>
+            <field name="prefix">APR/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

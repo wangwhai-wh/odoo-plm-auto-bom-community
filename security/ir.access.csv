@@ -1,0 +1,13 @@
+id,name,model_id,group_id/id,operation,domain
+access_plan_user,Production Plan User,plm.production.plan,group_plm_auto_bom_user,cru,
+access_plan_manager,Production Plan Manager,plm.production.plan,group_plm_auto_bom_manager,crud,
+access_plan_line_user,Plan Line User,plm.production.plan.line,group_plm_auto_bom_user,cru,
+access_plan_line_manager,Plan Line Manager,plm.production.plan.line,group_plm_auto_bom_manager,crud,
+access_request_user,Purchase Request User,auto.purchase.request,group_plm_auto_bom_user,cru,
+access_request_manager,Purchase Request Manager,auto.purchase.request,group_plm_auto_bom_manager,crud,
+access_request_line_user,Request Line User,auto.purchase.request.line,group_plm_auto_bom_user,cru,
+access_request_line_manager,Request Line Manager,auto.purchase.request.line,group_plm_auto_bom_manager,crud,
+plan_comp_rule,Plan multi-company,plm.production.plan,,crud,"[('company_id', 'in', company_ids)]"
+plan_line_comp_rule,Plan Line multi-company,plm.production.plan.line,,crud,"[('company_id', 'in', company_ids + [False])]"
+request_comp_rule,Request multi-company,auto.purchase.request,,crud,"[('company_id', 'in', company_ids)]"
+request_line_comp_rule,Request Line multi-company,auto.purchase.request.line,,crud,"[('company_id', 'in', company_ids + [False])]"

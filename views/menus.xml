@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="menu_plm_auto_bom_root" model="ir.ui.menu">
+            <field name="name">PLM Auto BoM</field>
+            <field name="sequence">30</field>
+            <field name="web_icon">plm_auto_bom,static/description/icon.png</field>
+        </record>
+
+        <record id="menu_production_plan" model="ir.ui.menu">
+            <field name="name">Production Plans</field>
+            <field name="parent_id" ref="menu_plm_auto_bom_root"/>
+            <field name="action" ref="production_plan_action"/>
+            <field name="sequence">10</field>
+        </record>
+
+        <record id="menu_purchase_request" model="ir.ui.menu">
+            <field name="name">Purchase Requests</field>
+            <field name="parent_id" ref="menu_plm_auto_bom_root"/>
+            <field name="action" ref="auto_purchase_request_action"/>
+            <field name="sequence">20</field>
+        </record>
+    </data>
+</odoo>
