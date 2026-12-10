@@ -1,5 +1,11 @@
 # Changelog
 
+## 20.0.1.1.1 (2026-12-10)
+
+### 修复
+- 补齐 zh_CN 翻译：分组标题、状态守卫报错、chatter 提示全部汉化。
+- 修正 po 条目缺 `#: code:addons/...` 引用与 `#. odoo-python` 注释导致译文不生效；重新导出 `plm_auto_bom.pot`，避免 `polib.merge` 把新条目标为 obsolete。
+
 ## 20.0.1.1.0 (2026-12-10)
 
 ### 修复

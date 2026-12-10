@@ -696,3 +696,33 @@ msgstr ""
 #: model:ir.module.module,summary:base.module_plm_auto_bom
 msgid "生产计划自动生成物料清单(BOM)，联动仓库库存；缺料自动汇总生成采购申请清单"
 msgstr ""
+
+#. module: plm_auto_bom
+#. odoo-python
+#: code:addons/plm_auto_bom/models/production_plan.py:0
+msgid "Stock can only be rechecked on a confirmed plan."
+msgstr "只有在已确认的计划上才能重新核对库存。"
+
+#. module: plm_auto_bom
+#. odoo-python
+#: code:addons/plm_auto_bom/models/production_plan.py:0
+msgid "Stock rechecked: the shortage purchase request was recomputed."
+msgstr "库存已重新核对：缺料采购申请已重新计算。"
+
+#. module: plm_auto_bom
+#. odoo-python
+#: code:addons/plm_auto_bom/models/production_plan.py:0
+msgid "Stock is sufficient again: the shortage lines of this request were cleared."
+msgstr "库存已满足：该申请的缺料行已清空。"
+
+#. module: plm_auto_bom
+#. odoo-python
+#: code:addons/plm_auto_bom/models/production_plan.py:0
+msgid "Shortage recomputed from plan %s."
+msgstr "已按计划 %s 重新计算缺料。"
+
+#. module: plm_auto_bom
+#. odoo-python
+#: code:addons/plm_auto_bom/models/production_plan.py:0
+msgid "Only a draft plan can be confirmed (current state: %s)."
+msgstr "只有草稿状态的计划才能确认（当前状态：%s）。"

@@ -48,6 +48,12 @@ sudo systemctl start odoo
 
 完整技术说明见 [docs/技术指南.md](docs/技术指南.md)，操作说明见 [docs/用户指南.md](docs/用户指南.md)。
 
+## 多语言
+
+- 内置 `i18n/zh_CN.po` 与 `i18n/plm_auto_bom.pot`：界面标签、按钮、报错与 chatter 消息均已汉化。
+- 升级后刷新译文：`sudo -u odoo /usr/bin/odoo -c /etc/odoo/odoo.conf -d <db> -u plm_auto_bom --i18n-overwrite --stop-after-init`。
+- 仓库内文档截图取自英文界面，中文环境下同样的按钮与提示显示为中文。
+
 ## 许可
 
 LGPL-3.0，见 [LICENSE](LICENSE)。

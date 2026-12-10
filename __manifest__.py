@@ -12,7 +12,7 @@ PLM Auto BOM
 
 链路：生产计划 -> 自动 BOM -> 制造订单 -> 库存核对 -> 缺料采购申请 -> (确认) 采购订单
 """,
-    "version": "20.0.1.1.0",
+    "version": "20.0.1.1.1",
     "category": "Manufacturing/PLM",
     "author": "Custom",
     "website": "",
